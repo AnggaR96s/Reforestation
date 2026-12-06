@@ -1,1 +1,1 @@
-## It takes guts to be an organ donor.
+## What do you get if you cross a turkey with a ghost? A poultry-geist!
