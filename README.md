@@ -1,1 +1,1 @@
-## Why didn't the number 4 get into the nightclub? Because he is 2 square.
+## Today a girl said she recognized me from vegetarian club, but I’m sure I’ve never met herbivore.
