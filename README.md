@@ -1,1 +1,1 @@
-## I’m on a whiskey diet. I’ve lost three days already.
+## As I get older, I think of all the people I lost along the way. Maybe a career as a tour guide wasn't such a good idea.
