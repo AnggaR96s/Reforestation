@@ -1,1 +1,1 @@
-## When is a door not a door? When it's ajar.
+## A red and a blue ship have just collided in the Caribbean. Apparently the survivors are marooned.
