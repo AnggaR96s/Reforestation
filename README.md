@@ -1,1 +1,3 @@
-## How do you fix a broken pizza? With tomato paste.
+## What is the difference between ignorance and apathy?
+## 
+## I don't know and I don't care.
