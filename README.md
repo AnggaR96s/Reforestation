@@ -1,1 +1,1 @@
-## I boiled a funny bone last night and had a laughing stock
+## How do you fix a broken pizza? With tomato paste.
