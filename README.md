@@ -1,1 +1,1 @@
-## I'll tell you what often gets over looked... garden fences.
+## I boiled a funny bone last night and had a laughing stock
