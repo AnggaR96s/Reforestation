@@ -1,1 +1,1 @@
-## Archaeology really is a career in ruins.
+## What don't watermelons get married? Because they cantaloupe.
