@@ -1,1 +1,1 @@
-## I ordered a chicken and an egg from Amazon. I'll let you know.
+## What are the strongest days of the week? Saturday and Sunday...the rest are weekdays.
