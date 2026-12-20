@@ -1,1 +1,1 @@
-## Why did the coffee file a police report? It got mugged.
+## Leather is great for sneaking around because it's made of hide.
