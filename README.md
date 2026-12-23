@@ -1,1 +1,1 @@
-## People are making apocalypse jokes like there’s no tomorrow.
+## Why did the fireman wear red, white, and blue suspenders? To hold his pants up.
