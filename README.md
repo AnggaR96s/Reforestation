@@ -1,1 +1,1 @@
-## Frankenstein enters a bodybuilding competition and finds he has seriously misunderstood the objective.
+## Why didn't the number 4 get into the nightclub? Because he is 2 square.
