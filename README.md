@@ -1,1 +1,1 @@
-## Why do cows not have toes? They lactose!
+## Where does batman go to the bathroom? The batroom.
