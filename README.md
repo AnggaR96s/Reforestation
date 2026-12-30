@@ -1,1 +1,1 @@
-## "I'll call you later." Don't call me later, call me Dad.
+## It was so cold yesterday my computer froze. My own fault though, I left too many windows open.
