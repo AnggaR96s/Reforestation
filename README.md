@@ -1,1 +1,1 @@
-## Why did the sentence fail the driving test? It never came to a full stop.
+## Why did the m&m go to school? Because it wanted to be a Smartie!
